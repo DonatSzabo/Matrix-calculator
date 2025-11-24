@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "D:/PC1T_Project/Matrix_Calculator/Matrix_Calculator/out/build/x64-debug/Matrix_Calculator/CMakeFiles/Matrix_Calculator.dir/embed.manifest"
